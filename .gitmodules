@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/rekib0023/ai_interview_coach__frontend
+[submodule "backend"]
+	path = backend
+	url = https://github.com/rekib0023/ai-interview-coach_backend
+[submodule "backend-learning"]
+	path = backend-learning
+	url = https://github.com/rekib0023/ai_interview_coach__backend_learning

@@ -1,0 +1,8 @@
+docs
+demos
+
+*.env
+
+frontend-legacy
+.cursor
+*/.agent
